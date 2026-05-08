@@ -21,7 +21,6 @@ This project offers several technical and functional advantages:
 •	Encourages creative thinking through digital art creation.
 •	Demonstrates file handling and real-time drawing mechanisms.
 •	Cross-platform compatibility makes it accessible to a wide user base.
-
  
 # Applications and Use Cases
 The Pixel Sketching App can be applied in numerous scenarios:
@@ -44,7 +43,6 @@ Significant Java methods and constructs include:
 
 # Conclusion
 The Pixel Sketching App exemplifies how core Java concepts can be combined to create a functional and engaging desktop application. It integrates user interface design, real-time drawing functionality, and image processing into a cohesive tool for artistic expression and educational exploration. This project demonstrates practical software development using Java and serves as a foundation for future enhancements such as animation, multi-layer drawing, or collaborative sketching.
-
  
 # Analyzed Software Details
 1. Programming Language:
@@ -77,17 +75,4 @@ The Pixel Sketching App exemplifies how core Java concepts can be combined to cr
 # Outputs (Screenshots):
  ![output](images/output-img.png)
  ![sketch-demo](images/sketch-demo.png)
-# Faculty :
-
-Dr. Lakshmi Manikyamba I
-Associate Professor
-
-Ms. Renuka A
-Assistant Professor 
-
-# Team Members:
-
-Mohammed Afifa Anjum 	- 23011A6645
-Geethika Mungara 		- 23011A6649
-S P Mridula 			- 23011A6655
-M. Ruthvika 			- 23011A6623
+ 
